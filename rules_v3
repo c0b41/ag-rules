@@ -1,0 +1,327 @@
+! Trakt.tv
+trakt.tv###snhb-in_content-1-0 > a.hu-ck--st-er-e250f397a:last-child > img
+trakt.tv###snhb-in_content-1-0
+trakt.tv###hu-ck--st-er-desk-top-wrapper
+trakt.tv##.af1a979-grid-item
+trakt.tv##a[href^="/vip/advertising"]
+trakt.tv##.snigel:upward(div):remove()
+||trakt.tv/assets/b6a0a7$image
+
+! EkşiSözlük
+eksisozluk.com###aside > iframe.lazy.lazy-loaded:nth-child(3)
+eksisozluk.com###aside > div.fb-page.fb_iframe_widget:nth-child(5) > span > iframe
+eksisozluk.com###aside > div.fb-page.fb_iframe_widget:nth-child(6) > span > iframe
+eksisozluk.com###twitter-widget-0
+eksisozluk.com###search-box-ad
+||connect.facebook.net/tr_TR/sdk.js*$domain=eksisozluk.com
+||platform.twitter.com/widgets.js*$domain=eksisozluk.com
+
+! GitHub
+github.com##body > div.notification-shelf
+github.com###feed-next
+github.com#$#.feed-left-sidebar{ width:300px !important; }
+github.com##[data-tab-item="agents"]
+! github.com##.check-annotation-warning
+
+! X / Twitter
+abs.twimg.com/responsive-web/client-web/Chirp-*.woff$font
+x.com#$#[role="menu"]{ width: 250px; }
+x.com##[aria-label="Gündemdekiler"]
+x.com##[aria-label="Gönderi istatistiklerini görüntüle"]
+x.com##[data-testid="DMDrawerHeader"]
+x.com##[data-testid="DMDrawer"]
+x.com##[data-testid="trend"]
+x.com##[aria-labelledby="accessible-list-9"]
+x.com##a[href^="/i/verified-orgs-signup"]
+x.com##a[href^="/i/twitter_blue_sign_up"]
+x.com##a[href^="/i/premium_sign_up"]
+x.com##a[href^="/i/connect_people?user_id="]
+x.com##a[href^="/i/flow/convert_to_professional"]
+x.com##a[href^="https://ads.x.com/"]
+x.com##a[href="/i/lists/suggested"]
+x.com##a[href="/i/verified-choose"]
+x.com##a[href="/i/spaces/start"]
+x.com##a[href="/i/grok"]
+x.com##a[href="/i/monetization"]
+x.com##a[href="/i/calls"]
+x.com##a[href="/i/connect_people"]
+x.com##a[href="/i/premium-business"]
+! x.com##a[href*="/communities"]
+x.com##a[href="/jobs"]
+x.com##a[href="/i/jf/creators/studio"]
+x.com##a[href*="/analytics"]:upward(div):remove()
+x.com##div[data-testid="sidebarColumn"]
+x.com##div[data-testid="GrokDrawer"]
+x.com##[aria-label="Topluluklar"]
+x.com##[aria-label="Zaman Akışı: Keşfet"]
+x.com##[aria-label="Profil"]
+x.com##[aria-label="Grok işlemleri"]
+x.com##[data-testid="verified_profile_visitor_upsell"]
+x.com##[data-testid="chat-drawer-root"]
+||x.com/i/api/1.1/users/recommendations.json
+
+! Spotify
+open.spotify.com##[data-testid="inAppMessageIframe"]
+open.spotify.com##[data-testid="signup-bar"]
+open.spotify.com##[aria-label="Premium'a Yükselt"]
+open.spotify.com##[aria-label="Notification to reload the page"]
+open.spotify.com##.sponsor-container
+open.spotify.com##div.GenericModal__overlay.GenericModal__overlay--animated.GenericModal__overlay--afterOpen
+open.spotify.com##a[href^="/download"]
+open.spotify.com##a[href^="https://www.spotify.com/premium"]
+
+! Spotify - Podcast suggestions
+open.spotify.com##[data-testid="inAppMessageContainer"]
+open.spotify.com##[aria-label="Hoşuna gidebilecek programlar"]
+open.spotify.com##[aria-label="15 dakikalık veya daha kısa programlar"]
+open.spotify.com##[aria-label="Denemeye değer programlar"]
+open.spotify.com##[data-testid="test-ref-div"]
+open.spotify.com##[aria-label="Komedi saati"]
+open.spotify.com##[aria-label="The Joe Rogan Experience dinleyicileri arasında popüler"]
+open.spotify.com##[aria-label="Teknoloji dünyası"]
+open.spotify.com##[aria-label="Yeni bölümler"]
+open.spotify.com##[aria-label="2020'nin En Çok Dinlenen Podcast'leri"]
+open.spotify.com##[aria-label="Her zaman güncel"]
+open.spotify.com##[aria-label="Manşetlerin ötesinde"]
+open.spotify.com##[aria-label="This month's featured songwriter"]
+open.spotify.com##[aria-label="Bu ay öne çıkan besteci"]
+open.spotify.com##[aria-label="Stories of Resilience"]
+open.spotify.com##[aria-label="Sana özel bölümler"]
+open.spotify.com##[aria-label="Bu çalma listesindeki içeriklere göre önerilenler"]
+open.spotify.com##[aria-label="Bugün için tavsiye"]
+open.spotify.com##[aria-label="Bugünün en çok dinlenenleri"]
+open.spotify.com##[aria-label="Popüler radyolar"]
+
+! Spotify - Embed styles
+open.spotify.com#$#.gMx7ZQAGhBSydDebRjyI{ border-radius: unset !important;}
+
+! Spotify - Playlist covers
+||dailymix-images.scdn.co^$domain=open.spotify.com
+||seed-mix-image.spotifycdn.com^$domain=open.spotify.com
+||newjams-images.scdn.co^$domain=open.spotify.com
+||pickasso.spotifycdn.com^$domain=open.spotify.com
+
+! Spotify - Ads and trackers
+||creativeservice-production.scdn.co^$domain=open.spotify.com
+||adeventtrackermonitoring.spotify.com^$domain=open.spotify.com
+||adeventtracker.spotify.com^$domain=open.spotify.com
+||aet.spotify.com^$domain=open.spotify.com
+||spclient.wg.spotify.com/storage-resolve/files/audio/interactive/*$domain=open.spotify.com
+||gew1-spclient.spotify.com/storage-resolve/files/*$domain=open.spotify.com
+||gew2-spclient.spotify.com/storage-resolve/files/*$domain=open.spotify.com
+||gew3-spclient.spotify.com/storage-resolve/files/*$domain=open.spotify.com
+||gew4-spclient.spotify.com/storage-resolve/files/*$domain=open.spotify.com
+||gew4-spclient.spotify.com/gabo-receiver-service/v3/events*$domain=open.spotify.com
+
+! Spotify - Fonts
+*.scdn.co/fonts/*.woff$font
+*.scdn.co/fonts/*.woff2$font
+*.scdn.co/fonts/*.ttf$font
+*.scdn.co/fonts/*.otf$font
+*.spotifycdn.com/cdn/fonts/*.woff2$font
+
+! YouTube
+youtube.com##[title="Play on TV"]
+youtube.com##[title="Miniplayer (i)"]
+youtube.com##.ytp-fullscreen-quick-actions
+youtube.com##.ytp-watch-later-button
+youtube.com##.ytp-share-button
+youtube.com###masthead-ad
+youtube.com##ytd-ad-slot-renderer
+youtube.com##yt-touch-feedback-shape
+youtube.com##.html5-endscreen
+youtube.com###voice-search-button
+youtube.com###ticket-shelf
+youtube.com##.ytp-quality-menu [role="menuitemradio"]:has-text(Premium)
+youtube.com#$#.ytd-thumbnail{ border-radius:unset !important; }
+youtube.com#$#ytmusic-description-shelf-renderer[is-track-lyrics-page]{ user-select: text !important; }
+
+! YouTube - Fullscreen player
+youtube.com##.html5-video-player.ended-mode .ytp-fullscreen-grid
+youtube.com##.html5-video-player.ended-mode.ytp-autonav-endscreen-cancelled-state .html5-endscreen:style(display: block !important;)
+youtube.com##.html5-video-player.ytp-fullscreen.ended-mode.ytp-autonav-endscreen-cancelled-state .html5-endscreen:style(top: 48px !important;)
+
+! YouTube - Shorts
+youtube.com###contents > grid-shelf-view-model:has(.shortsLockupViewModelHost)
+youtube.com##[is-shorts]
+www.youtube.com###guide [title="Shorts"], .ytd-mini-guide-entry-renderer[title="Shorts"]
+www.youtube.com##ytd-search ytd-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
+www.youtube.com##ytd-reel-shelf-renderer
+www.youtube.com##[tab-title="Shorts"]
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-grid-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
+www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-item-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
+www.youtube.com###related :is(ytd-compact-video-renderer,yt-lockup-view-model):has([overlay-style="SHORTS"],[href^="/shorts/"])
+
+! YouTube - Mixes
+youtube.com##ytd-rich-item-renderer:has([href*="start_radio=1"])
+youtube.com##ytd-compact-radio-renderer
+youtube.com##:is(#related yt-lockup-view-model,ytd-compact-video-renderer):has([href*="&start_radio=1"])
+youtube.com##ytd-radio-renderer
+youtube.com##:is(ytd-search yt-lockup-view-model,ytd-video-renderer[is-search]):has([href*="&start_radio=1"][aria-label])
+youtube.com##.ytp-videowall-still[data-is-mix="true"]
+youtube.com##ytd-compact-playlist-renderer:has([title^="YouTube"])
+youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer
+
+! YouTube - Members-only videos
+youtube.com###items > ytd-item-section-renderer > #contents > ytd-compact-movie-renderer:has(> #dismissible div[aria-label='Free with ads'])
+youtube.com###related yt-lockup-view-model .yt-content-metadata-view-model__metadata-row--metadata-row-wrap:has-text(Üyelere özel):upward(yt-lockup-view-model)
+youtube.com###related yt-lockup-view-model .yt-content-metadata-view-model__metadata-row--metadata-row-wrap:has-text(Mix- ):upward(yt-lockup-view-model)
+
+! YouTube - Tracking
+||music.youtube.com/youtubei/v1/log_event^$domain=music.youtube.com
+||youtube.com/youtubei/v1/log_event^$domain=www.youtube.com
+||youtube-nocookie.com/youtubei/v1/log_event
+||suggestqueries-clients*.youtube.com/complete/search^
+||youtube.com/api/stats/ads?
+||youtube.com/api/stats/atr
+||youtube.com/api/stats/delayplay?
+||youtube.com/api/stats/qoe?
+
+! Google search spam
+google.com#?#cite:contains(/anycodings.com/):nth-ancestor(5)
+google.com#?#cite:contains(/codegrepper.com/):nth-ancestor(5)
+google.com#?#cite:contains(/sololearn.com/):nth-ancestor(5)
+
+! Twitch
+assets.twitch.tv/assets/Roobert-*.woff2$font
+assets.twitch.tv/assets/Roobert-*.woff$font
+twitch.tv###channel-player-disclosures
+twitch.tv##[aria-label="Popular Channels"]
+twitch.tv##[aria-label*="Viewers Also Watch"]
+twitch.tv##[aria-label*="Open stories"]:upward(div):upward(div):remove()
+twitch.tv##[aria-label*="Recommended Categories"]
+twitch.tv##[data-popper-placement="bottom"]
+twitch.tv##[data-test-selector="sad-overlay"]
+twitch.tv##[data-a-target="roblox-link"]
+twitch.tv##.Layout-sc-nxg1ff-0 gTIuHP
+twitch.tv##.top-nav__prime
+twitch.tv###root > div > div.Layout-sc-nxg1ff-0.qViOJ > div.Layout-sc-nxg1ff-0.kXaHWh > main > div.root-scrollable.scrollable-area.scrollable-area--suppress-scroll-x > div.simplebar-scroll-content > div > div > div > div.Layout-sc-nxg1ff-0.gRnGwD.front-page-carousel
+twitch.tv###sideNav > div > div > div > div > div.simplebar-scroll-content > div > div > div.side-bar-contents > div > div.Layout-sc-nxg1ff-0.aleoz > div:nth-child(3)
+twitch.tv##[data-a-target="tw-core-button-label-text"]:has-text(/\bAd-Free\b/):upward(div)
+twitch.tv##.tw-new-item-indicator__container
+||ads.twitch.tv$domain=twitch.tv
+
+! Twitch - Extensions
+||extension-files.twitch.tv
+||ext-twitch.tv
+twitch.tv##.extensions-dock__layout
+twitch.tv##.extensions-video-overlay-size-container
+twitch.tv##.extensions-notifications
+twitch.tv##.extension-container
+twitch.tv##.extension-taskbar
+
+! Hacker News - Threadlines
+news.ycombinator.com##.comment-tree:style(overflow: hidden; position: relative;)
+news.ycombinator.com##.default, .comment, .morelink, .morespace:style(position: relative;)
+news.ycombinator.com##.default, .comment:style(background-color: #f6f6ef; box-shadow: 0 4px 0 8px #f6f6ef; position: relative; width: 100%;)
+news.ycombinator.com##.morespace:style(background-color: #f6f6ef; display: block; margin: 0 0 -30px; height: 40px !important;)
+news.ycombinator.com##.comtr > td > table:style(width: 100%;)
+news.ycombinator.com###hnmain > tbody > tr:last-child:style(position: relative;)
+
+! Hacker News - Hide selected topics
+news.ycombinator.com##tr.athing span.titleline > a:has-text(/\bTwitter\b/):upward(tr):remove()
+news.ycombinator.com##tr.athing span.titleline > a:has-text(/\bMusk\b/):upward(tr):remove()
+news.ycombinator.com##tr.athing span.titleline > a:has-text(/\bMastodon\b/):upward(tr):remove()
+news.ycombinator.com##tr.athing span.titleline > a:has-text(/\bTesla\b/):upward(tr):remove()
+news.ycombinator.com##tr.athing span.titleline > a:has-text(/\bReddit\b/):upward(tr):remove()
+
+! Reddit
+reddit.com##div.side:nth-child(5) > div.spacer:nth-child(5) > a.premium-banner-outer > form.premium-banner
+reddit.com#$#[aria-label="downvote"]{ display:block !important; visibility: unset !important;}
+reddit.com##.redesign-beta-optin
+reddit.com##.hidden-post-placeholder
+
+! Instagram - Styles
+instagram.com#$#._a995{ margin-top: 30px !important; }
+instagram.com#$#._a994{ margin-top: 30px !important; }
+instagram.com#$#._acun{ background-color: #fff !important; padding-bottom: 30px !important; padding-top: 30px !important; max-width: 100vw !important; }
+instagram.com#$#._acus{ align-items: center !important; }
+instagram.com#$#.xw7yly9{ max-width: 750px !important; padding-top: 20px !important; margin: 0 auto !important; }
+instagram.com##._aak3
+instagram.com##._aak9
+instagram.com##.x6bx242
+instagram.com##[data-pagelet="IGDChatTabsRootContent"]
+||instagram.com/logging/falco
+instagram.com##.xc26acl.xh8yej3.x1iyjqo2 > div:nth-of-type(2)
+
+! Substack
+substack.com#$#html { overflow: visible!important; }
+substack.com#$#body { overflow: visible!important; }
+substack.com##div[class^="subscribe-"]
+substack.com##.default-intro-popup
+
+! Last.fm
+last.fm##a[href="/pro"]
+last.fm##.stationlink-list
+last.fm##.metadata-column
+last.fm##.listening-report-row--upsell
+last.fm##.header-new-on-tour
+last.fm##.mpu-subscription-upsell
+
+! Trello
+trello.com##.js-list-color-picker
+trello.com##aside
+trello.com##[aria-label="Board switcher"]
+trello.com##[aria-label="Inbox"]
+trello.com##[aria-label="Planner"]
+trello.com##[aria-label="Drag to resize"]
+trello.com##[data-testid="premium-referrer-popup-dismiss-button"]
+trello.com##[data-testid="quick-card-editor-create-jira-work-item"]
+trello.com#$#.board-header > div{ padding: 0 !important; }
+trello.com#$#board-canvas{ margin-bottom: 0 !important; margin-top: 5px !important; }
+trello.com#$##board{ padding-bottom: 20px !important; }
+trello.com#$#[data-testid="card-back-name"]{ width: unset !important; }
+trello.com##.f4L8hdFI5mPAUb
+trello.com###island-nav
+
+! Apple Music
+music.apple.com##[data-testid="player-bar"]
+music.apple.com##[data-testid="banner-container"]
+music.apple.com##.navigation__native-cta
+||music.apple.com/includes/*$domain=music.apple.com
+||js-cdn.music.apple.com/musickit/v3/*
+
+! Shazam
+shazam.com##[data-test-id="home_impression_browserExtensionPromoBanner"]
+shazam.com##[data-test-id="home_impression_shazamButton"]
+shazam.com##[data-test-id="artist_impression_browserExtensionPromoBanner"]
+shazam.com##[data-test-id="artist_impression_concertsPromoBanner"]
+shazam.com##[data-test-id="track_impression_concertsPromoBanner"]
+shazam.com##[data-test-id="footerSection"]
+shazam.com##[class^="FloatingButtonContainer_floatingButtonContainer"]
+shazam.com##[class^="ExtensionPromoBanner_promoBannerContainer"]
+shazam.com##[class^="Footer_policyLabel"]
+shazam.com##[class^="AlbumPlaylistHeader_blurBg"]
+shazam.com##[class^="VideoHeaderContent"]
+shazam.com##[class^="Header_videoContainer"]
+shazam.com##[class^="VideoFallback_blurBackground"]
+shazam.com##[class^="VideoFallback_grayBackground"]
+shazam.com##[class^="NewTrackPageHeader_blurBackgroundContainer"]
+shazam.com#$#[class^="NewTrackPageHeader_playableCover"]{ width: 70% !important; }
+shazam.com#$#[class^="NewTrackPageHeader_headerContent"]{ margin: 70px 0 0 !important; }
+shazam.com##[data-test-id="track_impression_topSongs"]
+shazam.com##[data-test-id="track_impression_similarTracks"]
+shazam.com##[data-test-id="trackLyrics_attributions"]
+shazam.com##[name^="Connect"]:upward(1)
+shazam.com#$#[class^="LyricsContent_lyricSection"]{ margin-bottom: 3rem !important; }
+
+! Gmail
+mail.google.com##[aria-label~="Gemini"]:upward(div):remove()
+
+! Discord
+discord.com##a[href="/shop"]
+discord.com##a[href="/quest-home"]
+discord.com##a[href="/store"]
+
+! Raycast
+raycast.com##[class^="page_heroBackground"]
+
+! TikTok
+tiktok.com###top-right-action-bar
+
+! Pinterest
+pinterest.com##[data-test-id="business-account-switcher"]
+
+! Genius
+genius.com##[class^="RightSidebar__Container"]
