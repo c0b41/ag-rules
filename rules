@@ -331,6 +331,7 @@ trello.com###island-nav
 
 
 music.apple.com##[data-testid="player-bar"]
+music.apple.com##[data-testid="upsell-banner-inline"]
 music.apple.com##[data-testid="banner-container"]
 music.apple.com##.navigation__native-cta
 ||music.apple.com/includes/*$domain=music.apple.com
